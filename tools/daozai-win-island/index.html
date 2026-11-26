@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>帶啟動臺的win島 · ⭐NullMe⭐</title>
+  <meta name="description" content="基于 Renly1994/xiaotang-daozai v0.6.64 修改 · MIT 许可 · 非官方发布">
+  <meta property="og:title" content="帶啟動臺的win島 · ⭐NullMe⭐">
+  <meta property="og:description" content="基于 Renly1994/xiaotang-daozai v0.6.64 修改 · MIT 许可 · 非官方发布">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css?v=042d6c4e">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+<body>
+  <a class="sr-only" href="#main">跳到正文</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../../index.html">⭐NullMe⭐<span class="brand-dot"></span></a>
+      <nav class="nav-links">
+        <a href="../../tools/"><span class="nav-en">TOOLS</span><span class="nav-jp">ツール</span></a>
+        <a href="../../project/"><span class="nav-en">PROJECT</span><span class="nav-jp">プロジェクト</span></a>
+        <a href="../../myinterest/"><span class="nav-en">MY INTEREST</span><span class="nav-jp">興味</span></a>
+        <a href="../../work/"><span class="nav-en">WORK</span><span class="nav-jp">じむ</span></a>
+        <a href="../../about.html"><span class="nav-en">ABOUT</span><span class="nav-jp">について</span></a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换深浅色">
+          <span class="icon-sun" aria-hidden="true">☀</span><span class="icon-moon" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+<div class="wrap">
+  <div class="post-layout">
+    <article class="post">
+      <header class="post-head">
+        <p class="post-kicker">TOOLS · ツール · 2026.11.17</p>
+        <h1>帶啟動臺的win島</h1>
+        <p class="post-lead">基于 Renly1994/xiaotang-daozai v0.6.64 修改 · MIT 许可 · 非官方发布</p>
+        <ul class="post-meta"><li><span>日期</span><b>2026.11.17</b></li>
+          <li><span>标签</span><b>桌面工具 / 开源修改</b></li></ul>
+      </header>
+      <div class="prose"><p>基于开源项目 <a href="https://github.com/Renly1994/xiaotang-daozai" target="_blank" rel="noopener">xiaotang-daozai</a> v0.6.64 修改，作者「小唐的Token and Daozai contributors」，MIT 许可。这不是官方发布，与原作者无关。</p>
+<p>在顶部胶囊左侧加了一个热区：鼠标悬停在那块小方块上，展开一块 600×380 的「启动台」面板，一屏放下常用软件和文件夹，省得桌面铺满快捷方式。支持添加 exe / 快捷方式 / 文件夹、拖拽排序，右键可以以管理员权限打开、在文件夹中显示、复制路径。</p>
+<p>放在桌面上是这样：面板从顶部展开，壁纸基本不受影响。</p>
+<p><img src="../../assets/img/daozai-desktop.jpg" alt="整块桌面：启动台面板悬在顶部，下面是完整壁纸和任务栏" loading="lazy"></p>
+<p>免安装，Windows 10 / 11 x64 双击就能跑，不用装运行库。第一次用需要去设置里把「启动台」打开，再把常用软件添进去。清单存在 <code>%APPDATA%\Daozai\launcher.json</code>，换电脑时连这个文件一起拷过去就不用重配。</p>
+<p>⚠️ 不要点软件里的「设置 → 关于 → 检查更新」，会下载官方版覆盖自己，启动台就没了。</p>
+<p>老实说一句：只在本人一台 Win11 单屏机器上跑过，没有在第二台电脑上实测；「不依赖额外运行库」是从依赖分析看出来的，不是实机验证出来的。介意的话先在自己机器上双击跑一遍。</p>
+<h2 id="下载">下载</h2>
+<ul><li><a href="https://files.aminoacs1437.top/files/daozai/Daozai-Launcher-20261117-x64.exe" target="_blank" rel="noopener">Daozai-Launcher-20261117-x64.exe</a>（19.2 MB，免安装）</li><li><a href="https://files.aminoacs1437.top/files/daozai/SHA256SUMS.txt" target="_blank" rel="noopener">SHA256SUMS.txt</a>（下载后校验用）</li><li><a href="https://files.aminoacs1437.top/files/daozai/THIRD_PARTY_NOTICES.txt" target="_blank" rel="noopener">THIRD_PARTY_NOTICES.txt</a>（3.0 MB，全部依赖库的许可）</li><li><a href="https://files.aminoacs1437.top/files/daozai/LICENSE" target="_blank" rel="noopener">LICENSE</a>（MIT 原文）</li></ul>
+<p>exe 的 SHA256：<code>F69B9BD258D2FAB8DCE5F6792441BF0BAF714CF941E14926719FA397AF5C8E56</code>。在 PowerShell 里跑 <code>Get-FileHash .\Daozai-Launcher-20261117-x64.exe -Algorithm SHA256</code> 对一下，一样再双击。</p>
+<h2 id="许可mit-原文">许可（MIT 原文）</h2>
+<pre><code class="language-">MIT License
+
+Copyright (c) 2026 小唐的Token and Daozai contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</code></pre>
+<p>本页的修改部分同样以 MIT 发布，改动文件：<code>src/launcher.rs</code>（新增）、<code>src/lib.rs</code>、<code>src/model.rs</code>、<code>src/app.rs</code>、<code>src/pages.rs</code>、<code>src/system.rs</code>、<code>src/main.rs</code>、<code>src/extras.rs</code>、<code>src/icons.rs</code>、<code>src/side_dock.rs</code>。</p></div>
+    </article>
+    <aside class="toc">
+    <p class="toc-title">目录</p>
+    <ul>
+      <li class="lv2"><a href="#下载">下载</a></li>
+      <li class="lv2"><a href="#许可mit-原文">许可（MIT 原文）</a></li>
+    </ul>
+  </aside>
+  </div>
+</div>
+  </main>
+  <script src="../../assets/app.js?v=eeaba5bd" defer></script>
+</body>
+</html>
