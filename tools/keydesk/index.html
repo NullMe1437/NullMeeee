@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KeyDesk 鍵盤桌面 · ⭐NullMe⭐</title>
+  <meta name="description" content="安卓桌面启动器 · 敲两个字母直接开应用 · 无联网权限 · MIT 开源">
+  <meta property="og:title" content="KeyDesk 鍵盤桌面 · ⭐NullMe⭐">
+  <meta property="og:description" content="安卓桌面启动器 · 敲两个字母直接开应用 · 无联网权限 · MIT 开源">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css?v=042d6c4e">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+<body>
+  <a class="sr-only" href="#main">跳到正文</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../../index.html">⭐NullMe⭐<span class="brand-dot"></span></a>
+      <nav class="nav-links">
+        <a href="../../tools/"><span class="nav-en">TOOLS</span><span class="nav-jp">ツール</span></a>
+        <a href="../../project/"><span class="nav-en">PROJECT</span><span class="nav-jp">プロジェクト</span></a>
+        <a href="../../myinterest/"><span class="nav-en">MY INTEREST</span><span class="nav-jp">興味</span></a>
+        <a href="../../work/"><span class="nav-en">WORK</span><span class="nav-jp">じむ</span></a>
+        <a href="../../about.html"><span class="nav-en">ABOUT</span><span class="nav-jp">について</span></a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换深浅色">
+          <span class="icon-sun" aria-hidden="true">☀</span><span class="icon-moon" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+<div class="wrap">
+  <div class="post-layout">
+    <article class="post">
+      <header class="post-head">
+        <p class="post-kicker">TOOLS · ツール · 2026.12.13</p>
+        <h1>KeyDesk 鍵盤桌面</h1>
+        <p class="post-lead">安卓桌面启动器 · 敲两个字母直接开应用 · 无联网权限 · MIT 开源</p>
+        <ul class="post-meta"><li><span>日期</span><b>2026.12.13</b></li>
+          <li><span>标签</span><b>安卓 / 桌面工具 / 自写</b></li></ul>
+      </header>
+      <div class="prose"><p>把安卓桌面换成一块「键盘」：桌面只剩壁纸，按两个键直接打开对应应用，不翻图标、不滑页。</p>
+<p>起因很朴素——手机重启后桌面布局全乱，懒得重排，干脆做一个不用排的桌面。</p>
+<p><img src="../../assets/img/keydesk-preview.jpg" alt="三张实机截图：主桌面（壁纸 + 键盘）、键位表、外观实时预览" loading="lazy"></p>
+<h2 id="怎么用">怎么用</h2>
+<ul><li><strong>双键直开</strong>：<code>v1</code>、<code>t2</code>、<code>ht</code> 这种两位组合，敲完立刻启动，不用回车</li><li><strong>单键 + 回车</strong>：一个字母配回车</li><li><strong>F1–Fn 快捷栏</strong>：可选 1–10 个，能放在键盘顶部 / 底部 / 左侧 / 右侧 / 左右平分</li><li><strong>应用抽屉</strong>：壁纸空白处上滑唤出，带搜索，自动避开底部全面屏手势区</li><li><strong>设置入口</strong>：默认长按回车 0.6 秒；也能把「打开设置」绑到任意键位，键位删光会自动恢复长按回车，防止把自己锁在外面</li></ul>
+<p>其余功能都围绕「少点两下」：可选的桌面文字（竖排、字体、描边、透明度都能调）、音乐频谱、双开分身识别、应用长按快捷方式直绑（微信「扫一扫」、付款码这类）、Shizuku 一键清后台、设置导出导入。</p>
+<h2 id="安装">安装</h2>
+<ul><li><a href="https://files.aminoacs1437.top/files/keydesk/KeyDesk-v1.0.0.apk" target="_blank" rel="noopener">KeyDesk-v1.0.0.apk</a>（2.3 MB，Android 8.0 及以上）</li><li><a href="https://files.aminoacs1437.top/files/keydesk/SHA256SUMS.txt" target="_blank" rel="noopener">SHA256SUMS.txt</a></li></ul>
+<p>APK 的 SHA256：<code>EDAF4F84B2C2A5994DDF74A81DB0AEA087DB5902375FDBFF8692D973A15E1D4A</code>，与 GitHub 发布页给出的一致。</p>
+<p>安装时系统会提示「未知来源」，需要允许浏览器或文件管理器安装应用。装完不会自动接管桌面——先在「总控」里打开桌面入口，再设为默认桌面。</p>
+<p><strong>防卡死</strong>：长按退格 <code>⌫</code> 5 秒（可调 5–8 秒）强制退出桌面模式，回到原系统桌面；「重启手机自动恢复原桌面」默认开启。这两条是特意做的保险，别关。</p>
+<h2 id="权限">权限</h2>
+<p>安装包清单里只有四个权限：开机自启、震动、录音、音频设置（后两个给频谱用，功能默认关闭）。另外可选 Shizuku 权限，用来清后台。<strong>没有联网权限</strong>，装完用任何权限查看器都能核对。</p>
+<h2 id="兼容性">兼容性</h2>
+<p>只在 realme Neo8（realme UI 7.0）一台机器上长测过，其他品牌和系统版本没验证。它是标准 Launcher，理论上 Android 8.0 以上都能装，但国产 ROM 对第三方桌面的限制差别很大，装之前建议先记下当前桌面布局。</p>
+<h2 id="源码">源码</h2>
+<p>MIT 许可，代码和后续更新都在仓库：<a href="https://github.com/NullMe1437/KeyDesk" target="_blank" rel="noopener">NullMe1437/KeyDesk</a>。</p></div>
+    </article>
+    <aside class="toc">
+    <p class="toc-title">目录</p>
+    <ul>
+      <li class="lv2"><a href="#怎么用">怎么用</a></li>
+      <li class="lv2"><a href="#安装">安装</a></li>
+      <li class="lv2"><a href="#权限">权限</a></li>
+      <li class="lv2"><a href="#兼容性">兼容性</a></li>
+      <li class="lv2"><a href="#源码">源码</a></li>
+    </ul>
+  </aside>
+  </div>
+</div>
+  </main>
+  <script src="../../assets/app.js?v=eeaba5bd" defer></script>
+</body>
+</html>
